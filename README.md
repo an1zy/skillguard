@@ -1,6 +1,6 @@
 <div align="center">
 
-# skillguard.
+# ● skillguard
 ### *Pre-Install Security Gate &amp; Supply-Chain Scanner for AI Agent Skills &amp; MCP Servers*
 
 [![CI](https://github.com/an1zy/skillguard/actions/workflows/ci.yml/badge.svg?style=for-the-badge)](https://github.com/an1zy/skillguard/actions/workflows/ci.yml)

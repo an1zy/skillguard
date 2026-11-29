@@ -1,6 +1,6 @@
 <div align="center">
 
-# skillguard.
+# ● skillguard
 ### *Сканер безопасности и шлюз перед установкой для AI Agent Skills (`SKILL.md`), `.cursorrules` и MCP-серверов*
 
 [![CI](https://github.com/an1zy/skillguard/actions/workflows/ci.yml/badge.svg?style=for-the-badge)](https://github.com/an1zy/skillguard/actions/workflows/ci.yml)
